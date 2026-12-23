@@ -4,12 +4,12 @@ lead:
 project: Your project
 ---
 
-<div style="display:grid;grid-template-columns:repeat(2,1fr);column-gap:4px;margin-bottom:24px;line-height:0;">
+<div style="display:grid;grid-template-columns:repeat(2,1fr);column-gap:4px;margin-top:0;margin-bottom:16px;line-height:0;">
   <img src="https://raw.githubusercontent.com/christiw-beep/taxonpages/main/pages/20240924_105258.jpg" style="width:100%;height:200px;object-fit:cover;" alt="Heteroptera habitat"/>
   <img src="https://raw.githubusercontent.com/christiw-beep/taxonpages/main/pages/AMNH_ENT 00096135_MM6658_Daleapidea_decorata_dorsal.png" style="width:100%;height:200px;object-fit:cover;" alt="Daleapidea decorata"/>
 </div>
 
-## Overview
+<h2 style="margin-top:8px;">Overview</h2>
 
 Welcome to the Catalog of Heteroptera, a website of taxon pages generated from the Heteropteran Catalog Project, a comprehensive collaborative effort managed in [TaxonWorks](https://taxonworks.org). This projects builds on the efforst by Maldonado, Carvalho, etc.
 
