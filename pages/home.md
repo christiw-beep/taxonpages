@@ -13,7 +13,7 @@ project: Your project
 
 Welcome to the Catalog of Heteroptera, a website of taxon pages generated from the Heteropteran Catalog Project, a comprehensive collaborative effort managed in [TaxonWorks](https://taxonworks.org). This projects builds on the efforst by Maldonado, Carvalho, etc.
 
-<div style="display:grid;grid-template-columns:repeat(2,1fr);column-gap:4px;margin:24px 0;line-height:0;">
+<div style="display:grid;grid-template-columns:repeat(2,1fr);column-gap:4px;margin-top:8px;margin-bottom:24px;line-height:0;">
   <img src="https://raw.githubusercontent.com/christiw-beep/taxonpages/main/pages/UCR ENT 00111639_ED3677_Ommatides_Brazil_M_lateral_org tif-edited.png" style="width:100%;height:200px;object-fit:cover;" alt="Ommatides lateral"/>
   <img src="https://raw.githubusercontent.com/christiw-beep/taxonpages/main/pages/UCR_ENT 00113546_RCW 4125_Phymata_lateral_org tif (1x 1.6x).png" style="width:100%;height:200px;object-fit:cover;" alt="Phymata lateral"/>
 </div>
